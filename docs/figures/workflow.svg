@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="628.2pt" height="144.684pt" viewBox="0 0 628.2 144.684" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 144.684
+L 628.2 144.684
+L 628.2 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 9.6552 117.9414
+L 115.8426 117.9414
+Q 117.0702 117.9414 117.0702 116.63856
+L 117.0702 30.65112
+Q 117.0702 29.34828 115.8426 29.34828
+L 9.6552 29.34828
+Q 8.4276 29.34828 8.4276 30.65112
+L 8.4276 116.63856
+Q 8.4276 117.9414 9.6552 117.9414
+z
+" clip-path="url(#p762024f2a8)" style="fill: #ebf5f4; stroke: #8eb6b4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 132.4152 117.9414
+L 238.6026 117.9414
+Q 239.8302 117.9414 239.8302 116.63856
+L 239.8302 30.65112
+Q 239.8302 29.34828 238.6026 29.34828
+L 132.4152 29.34828
+Q 131.1876 29.34828 131.1876 30.65112
+L 131.1876 116.63856
+Q 131.1876 117.9414 132.4152 117.9414
+z
+" clip-path="url(#p762024f2a8)" style="fill: #ebf5f4; stroke: #8eb6b4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 255.1752 117.9414
+L 361.3626 117.9414
+Q 362.5902 117.9414 362.5902 116.63856
+L 362.5902 30.65112
+Q 362.5902 29.34828 361.3626 29.34828
+L 255.1752 29.34828
+Q 253.9476 29.34828 253.9476 30.65112
+L 253.9476 116.63856
+Q 253.9476 117.9414 255.1752 117.9414
+z
+" clip-path="url(#p762024f2a8)" style="fill: #ebf5f4; stroke: #8eb6b4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 377.9352 117.9414
+L 484.1226 117.9414
+Q 485.3502 117.9414 485.3502 116.63856
+L 485.3502 30.65112
+Q 485.3502 29.34828 484.1226 29.34828
+L 377.9352 29.34828
+Q 376.7076 29.34828 376.7076 30.65112
+L 376.7076 116.63856
+Q 376.7076 117.9414 377.9352 117.9414
+z
+" clip-path="url(#p762024f2a8)" style="fill: #ebf5f4; stroke: #8eb6b4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 500.6952 117.9414
+L 606.8826 117.9414
+Q 608.1102 117.9414 608.1102 116.63856
+L 608.1102 30.65112
+Q 608.1102 29.34828 606.8826 29.34828
+L 500.6952 29.34828
+Q 499.4676 29.34828 499.4676 30.65112
+L 499.4676 116.63856
+Q 499.4676 117.9414 500.6952 117.9414
+z
+" clip-path="url(#p762024f2a8)" style="fill: #ebf5f4; stroke: #8eb6b4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #164b52" x="62.7489" y="56.0565" transform="rotate(-0 62.7489 56.0565)">Screen</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(32.500463 84.261672)">Eligible dates</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(32.710697 95.064133)">and QA mask</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 119.685144 72.99342
+Q 124.435243 72.99342 128.067307 72.99342
+" style="fill: none; stroke: #476672; stroke-linecap: round"/>
+    <path d="M 124.067307 70.99342
+L 128.067307 72.99342
+L 124.067307 74.99342
+" style="fill: none; stroke: #476672; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #164b52" x="185.5089" y="56.0565" transform="rotate(-0 185.5089 56.0565)">Split</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(145.234603 84.261672)">Train / validation /</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(149.584838 95.064133)">exploratory test</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 242.445144 72.99342
+Q 247.195243 72.99342 250.827307 72.99342
+" style="fill: none; stroke: #476672; stroke-linecap: round"/>
+    <path d="M 246.827307 70.99342
+L 250.827307 72.99342
+L 246.827307 74.99342
+" style="fill: none; stroke: #476672; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #164b52" x="308.2689" y="56.0565" transform="rotate(-0 308.2689 56.0565)">Standardize</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(270.247416 84.261672)">Per-pixel training</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(277.858744 95.064133)">mean and SD</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 365.205144 72.99342
+Q 369.955243 72.99342 373.587307 72.99342
+" style="fill: none; stroke: #476672; stroke-linecap: round"/>
+    <path d="M 369.587307 70.99342
+L 373.587307 72.99342
+L 369.587307 74.99342
+" style="fill: none; stroke: #476672; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #164b52" x="431.0289" y="56.0565" transform="rotate(-0 431.0289 56.0565)">Encode</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(392.684681 84.261672)">32-date windows</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(402.924994 95.064133)">with stride 8</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 487.965144 72.99342
+Q 492.715243 72.99342 496.347307 72.99342
+" style="fill: none; stroke: #476672; stroke-linecap: round"/>
+    <path d="M 492.347307 70.99342
+L 496.347307 72.99342
+L 492.347307 74.99342
+" style="fill: none; stroke: #476672; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #164b52" x="553.7889" y="56.0565" transform="rotate(-0 553.7889 56.0565)">Evaluate</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(509.561634 84.261672)">Shared hidden cells</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(516.705384 95.064133)">and pixel means</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p762024f2a8">
+   <rect x="7.2" y="7.2" width="613.8" height="130.284"/>
+  </clipPath>
+ </defs>
+</svg>

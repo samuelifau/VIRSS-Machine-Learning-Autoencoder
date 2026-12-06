@@ -1,0 +1,20 @@
+{
+  "experiment": "Temporal Window Representation Autoencoder V3",
+  "window_length_eligible_dates": 32,
+  "window_stride_eligible_dates": 8,
+  "latent_dim": 16,
+  "hidden_dim": 64,
+  "seed": 2026,
+  "training_period": "2020-2022",
+  "validation_period": "2023",
+  "test_period": "2024",
+  "input_channels": [
+    "standardized_radiance",
+    "observation_mask",
+    "calendar_gap"
+  ],
+  "target": "standardized_radiance",
+  "objective": "masked_window_reconstruction",
+  "forecasting": false,
+  "notes": "Windows are split-contained; no window crosses train/validation/test boundaries."
+}

@@ -1,0 +1,172 @@
+{
+  "status": "DESIGN_FROZEN_EXECUTION_LOCKED",
+  "device": "cpu",
+  "deterministic_algorithms": true,
+  "torch_threads": 1,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 128,
+  "maximum_epochs": 200,
+  "early_stopping_patience": 20,
+  "minimum_improvement": 0.0,
+  "checkpoint_tie_break": "earliest_epoch",
+  "training_years": [
+    2020,
+    2021,
+    2022
+  ],
+  "validation_year": 2023,
+  "exploratory_test_year": 2024,
+  "model_seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+  ],
+  "latent_dimensions": [
+    2,
+    4,
+    8
+  ],
+  "training_corruption": {
+    "mechanism": "random",
+    "nominal_rate": 0.2,
+    "mask_seed_schedule": "cyclic_frozen_masks",
+    "tags": [
+      "train__2026__random__all__p20",
+      "train__2027__random__all__p20",
+      "train__2028__random__all__p20",
+      "train__2029__random__all__p20",
+      "train__2030__random__all__p20"
+    ],
+    "same_schedule_across_ablations": true,
+    "same_schedule_across_experiments": true
+  },
+  "validation": {
+    "tags": [
+      "validation__2026__random__all__p20",
+      "validation__2027__random__all__p20",
+      "validation__2028__random__all__p20",
+      "validation__2029__random__all__p20",
+      "validation__2030__random__all__p20"
+    ],
+    "metric": "macro_source_standardized_mse",
+    "aggregation": "arithmetic_mean_of_evaluable_mask_metrics",
+    "empty_target_policy": "not_evaluable",
+    "checkpoint_selection": "minimum_validation_metric",
+    "score_mask": "artificially_hidden_observed_cells",
+    "required_evaluable_masks": 5,
+    "incomplete_validation_support_policy": "reject_checkpoint_selection",
+    "nonfinite_metric_policy": "fail_job",
+    "checkpoint_tie_break": "earliest_epoch"
+  },
+  "batch_order": {
+    "shuffle": true,
+    "seed_rule": "model_seed_plus_epoch",
+    "drop_last": false
+  },
+  "pca_fit_scope": "authorized_training_observed_rows_only",
+  "test_used_for_checkpoint_selection": false,
+  "test_used_for_hyperparameter_selection": false,
+  "confirmatory_test_available": false,
+  "full_factorial_execution_approved": false,
+  "protocol_compatibility_review_completed": true,
+  "model_training_authorized": false,
+  "stage": "46D.7B.6D.2",
+  "contract_version": "1.0.0",
+  "frozen_protocol_sha256": "bd00c8c76bfb98249ae5cba2f22532229ddc30882c61010522aba1f040204529",
+  "primary_experiment": "B0",
+  "additional_experiments": [
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+  ],
+  "selected_ae_jobs": 3690,
+  "deferred_ae_jobs": 10710,
+  "experiment_group_counts": {
+    "G1_primary_temporal": 90,
+    "G2_temporal_extension": 360,
+    "G3_primary_spatial": 2250,
+    "G4_robust_sensitivity": 90,
+    "G5_buffer_sensitivity": 900
+  },
+  "training_runner_validated": false,
+  "scientific_data_validation_completed": false,
+  "training_objectives": {
+    "A0": "all_cells_including_natural_placeholders",
+    "A1": "pooled_originally_observed_cells",
+    "A2": "pooled_originally_observed_cells_with_mask_input",
+    "A3": "equal_available_source_mean_losses"
+  },
+  "training_target_policy": {
+    "target": "full_original_standardized_target",
+    "artificial_hidden_values_excluded_from_input": true,
+    "artificial_hidden_values_retained_as_targets": true,
+    "natural_missing_targets_excluded_except_A0": true,
+    "A0_is_negative_control": true,
+    "source_balanced_loss_aggregation": "equal_nonempty_source_means_per_minibatch"
+  },
+  "pca": {
+    "solver": "full",
+    "fit_years": [
+      2020,
+      2021,
+      2022
+    ],
+    "fit_rows": "authorized_scope_training_rows",
+    "fit_input": "naturally_observed_training_matrix",
+    "imputation": "observed_training_feature_mean",
+    "imputation_mean_computed_in_scaled_space": true,
+    "artificially_hidden_input_imputation": "reuse_training_feature_mean",
+    "fit_on_validation": false,
+    "fit_on_test": false,
+    "refit_for_each_evaluation_mask": false,
+    "deterministic_seed_duplicates_removed": true
+  },
+  "evaluation": {
+    "observed_reconstruction": "natural_observation_mask_without_artificial_corruption",
+    "hidden_reconstruction": "artificially_hidden_originally_observed_cells",
+    "report_observed_and_hidden_separately": true,
+    "all_frozen_mask_configurations_required": true,
+    "mask_rates": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "mask_mechanisms": [
+      "random",
+      "source_block"
+    ],
+    "mask_seeds": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+    ],
+    "cross_experiment_comparison": "matched_rows_features_masks_and_source_support",
+    "native_feature_metrics_not_used_to_rank_B0_B4": true,
+    "naturally_missing_targets_scored": false,
+    "empty_target_status": "not_evaluable",
+    "bootstrap_replicates": 1000,
+    "bootstrap_confidence_level": 0.95,
+    "bootstrap_unit": "spatial_block",
+    "bootstrap_conditional_on_fitted_models": true,
+    "bootstrap_paired": true,
+    "test_used_for_model_selection": false,
+    "confirmatory_test_available": false
+  },
+  "pending_requirements": [
+    "persistent_training_runner",
+    "synthetic_optimizer_and_checkpoint_validation",
+    "real_data_no_optimizer_runner_validation",
+    "alternative_spatial_configuration_review",
+    "finite_complete_cohort_sensitivity",
+    "quality_complete_cohort_sensitivity",
+    "scientific_source_data_validation",
+    "final_training_authorization"
+  ]
+}

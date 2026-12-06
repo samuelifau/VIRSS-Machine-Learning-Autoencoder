@@ -1,0 +1,82 @@
+{
+  "src/viirs_ae/observed.py": {
+    "source": "02_Code/01_Preprocessing/train_temporal_representation_ae_v3.py",
+    "sha256": "ea5b281c6cc2fe4d9faca133788cf33d993f0369516070f0097bfd1b1883cdb6",
+    "release_sha256": "2c2b28bfbeeb653ee890ff27dfe1fce4878e90f5dc635ab0a488e0b2c44711bb"
+  },
+  "src/viirs_ae/hidden.py": {
+    "source": "02_Code/01_Preprocessing/run_viirs_temporal_denoising_ae_v4_a1_corrected.py",
+    "sha256": "cdb8afa9b9a97d832cb564ca80ef23c8bbe051287b058a81926637872cce2f1a",
+    "release_sha256": "5a63a44c12e076ab8ac7b7e6b213be7d16942ca2f96334b29f3ab33d644f1010"
+  },
+  "src/viirs_ae/evaluate.py": {
+    "source": "02_Code/01_Preprocessing/evaluate_viirs_v3_vs_v4a1_matched_mask.py",
+    "sha256": "6b92e6e1535dc3f1d5c731de4a540d53e16f770a622358558048367b27fa8925",
+    "release_sha256": "1bf41899d3d2e7d217427c191dbd2b170bc974ac9a8d6c52444ab3ea99971626"
+  },
+  "scripts/prepare_temporal.py": {
+    "source": "02_Code/01_Preprocessing/prepare_temporal_autoencoder_scenario_B.py",
+    "sha256": "76d108215d1d7b42005231f2b9bc98d6fe0fb5f7bf378e92bd644abca8e2565a",
+    "release_sha256": "7f786a88270a9db072950e5473a507d8c7c3c8f51fbbb6fd2d80857265298319"
+  },
+  "src/viirs_ae/multisource.py": {
+    "source": "02_Code/03_MultiSource_Model/multisource_models.py",
+    "sha256": "a36ce773c3e9c3657ec861ba768532de553e2cd43946defee21797666d0fe9c6",
+    "release_sha256": "a36ce773c3e9c3657ec861ba768532de553e2cd43946defee21797666d0fe9c6"
+  },
+  "src/viirs_ae/objectives.py": {
+    "source": "02_Code/03_MultiSource_Model/multisource_objectives.py",
+    "sha256": "b07724126710d5141ef861aaef5fc045e1027d636ff1e03420edddb9c06ca9c2",
+    "release_sha256": "b07724126710d5141ef861aaef5fc045e1027d636ff1e03420edddb9c06ca9c2"
+  },
+  "src/viirs_ae/spatial_bootstrap.py": {
+    "source": "02_Code/03_MultiSource_Model/multisource_spatial_bootstrap.py",
+    "sha256": "9a04395a20ecb3e353eed6e4805eb561ef174287471b0cf66ea73edb8cfbd66f",
+    "release_sha256": "9a04395a20ecb3e353eed6e4805eb561ef174287471b0cf66ea73edb8cfbd66f"
+  },
+  "configs/temporal.json": {
+    "source": "02_Code/01_Preprocessing/temporal_ae_v3.json",
+    "sha256": "c39c4a3c77cc8dd71b3e6bc1f479c71196257af07bbbd5f8710da29c21e9776d",
+    "release_sha256": "c39c4a3c77cc8dd71b3e6bc1f479c71196257af07bbbd5f8710da29c21e9776d"
+  },
+  "configs/multisource_design.json": {
+    "source": "03_Results/46D7B6D2_Final_Training_Design/run_20261204T035834424974Z/final_training_design_contract.json",
+    "sha256": "65e38431d6af0e2edee39c98dd8e3561764c8861c99da6ef7e10758167824ec2",
+    "release_sha256": "65e38431d6af0e2edee39c98dd8e3561764c8861c99da6ef7e10758167824ec2"
+  },
+  "configs/feature_sets.json": {
+    "source": "03_Results/45D2_Feature_Registry/run_20261203T200803377464Z/experiment_feature_sets.json",
+    "sha256": "6cd6559cd0b8223d51c8b1262980821197ad6eff886aa454690c676ddf03d2a8",
+    "release_sha256": "6cd6559cd0b8223d51c8b1262980821197ad6eff886aa454690c676ddf03d2a8"
+  },
+  "evidence/history.csv": {
+    "source": "06_Notes_and_Logs/SUPERVISION_REVISION/20261205T143624209379Z/history.csv",
+    "sha256": "afdea58d5e9b7243f6c6823318512aa5d053e6bacedc5a319035c9ced9eab677",
+    "release_sha256": "afdea58d5e9b7243f6c6823318512aa5d053e6bacedc5a319035c9ced9eab677"
+  },
+  "evidence/matched_reconstruction.csv": {
+    "source": "06_Notes_and_Logs/SUPERVISION_REVISION/20261205T143624209379Z/matched_reconstruction.csv",
+    "sha256": "7ca214c49e8b15086bd94ddbc82e2f9abb71a9b28079d098ec834c084ba4cbb2",
+    "release_sha256": "7ca214c49e8b15086bd94ddbc82e2f9abb71a9b28079d098ec834c084ba4cbb2"
+  },
+  "src/viirs_ae/spatial.py": {
+    "source": "02_Code/01_Preprocessing/train_spatial_autoencoder_scenario_B.py",
+    "sha256": "f889e5a9191a9f30caedd73d68b7e5e819243b0023431444d167d16088884cac",
+    "release_sha256": "7541dbd4776758451f968664f921bb786a717925306c22367b33807ce7f9b0d3"
+  },
+  "src/viirs_ae/pca.py": {
+    "source": "02_Code/02_Validation/stage42_feature_space_visualization.py",
+    "sha256": "092778772b9e122f012edd768fe5dbd42cc081ab6f94a4c24bac541fd13c3a4b",
+    "release_sha256": "f89586c6ef7941f0d04ac951cb7f7f8deb0bfa13485007bc8f90ef37359d849b"
+  },
+  "docs/figures/temporal.svg": {
+    "source": "01_viirs_temporal_autoencoder.svg",
+    "sha256": "99654def21ab80aba172f2ae6d49b26df1b0b79d6c112a51b68a955d6949b0ab",
+    "release_sha256": "7a40cf325f9f6cb514520863901e62620ade931e99a642daf2f425a26dd70bb7"
+  },
+  "docs/figures/multisource.svg": {
+    "source": "02_multisource_mask_aware_autoencoder.svg",
+    "sha256": "006a51401ca591509d3d49e32fff674bcdcf8e482851f7d4eb574d460c1554f8",
+    "release_sha256": "b3f9913de30357e654b24264c2c17ba555e0c424d89fc2db18ce37cc0fe95600"
+  }
+}
